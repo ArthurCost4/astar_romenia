@@ -17,13 +17,13 @@ print(f'Fronteira agora: {fronteira}')
 
 for vizinho, custo_estrada in mapa_romenia[cidade_atual]:
     novo_g = g_atual + custo_estrada
-    #print(novo_g)
+    print(novo_g)
     novo_h = heuristica_bucareste[vizinho]
-    #print(novo_h)
+    print(novo_h)
     novo_f = novo_g + novo_h
-    #print(novo_f)
+    print(novo_f)
     novo_caminho = caminho + [vizinho]
-    #print(novo_caminho)
+    print(novo_caminho)
     fronteira.append((novo_f, novo_g, vizinho, novo_caminho))
 
 print()
