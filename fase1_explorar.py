@@ -6,9 +6,17 @@ print(f'Quantidade de valores de h(n): {len(heuristica_bucareste)}')
 
 # Passo 3 
 vizinhos_arad = mapa_romenia['Arad']
+vizinhos_drobeta = mapa_romenia['Drobeta']
+vizinhos_vaslui = mapa_romenia['Vaslui']
 print()
 print(f'Vizinhos de Arad: {vizinhos_arad}')
 print(f'Tipo do valor: {type(vizinhos_arad)}')
+print()
+print(f'Vizinhos de Drobeta: {vizinhos_drobeta}')
+print(f'Tipo do valor: {type(vizinhos_drobeta)}')
+print()
+print(f'Vizinhos de Vaslui: {vizinhos_vaslui}')
+print(f'Tipo do valor: {type(vizinhos_vaslui)}')
 
 # Passo 4
 primeira = vizinhos_arad[0]
@@ -16,8 +24,27 @@ print()
 print(f'Primeira estrada que sai de Arad: {primeira}')
 print(f'    posição [0] -> cidade vizinha: {primeira[0]}')
 print(f'    posição [1] -> custo em km   : {primeira[1]}')
+primeira = vizinhos_drobeta[0]
+print()
+print(f'Primeira estrada que sai de Drobeta: {primeira}')
+print(f'    posição [0] -> cidade vizinha: {primeira[0]}')
+print(f'    posição [1] -> custo em km   : {primeira[1]}')
+primeira = vizinhos_vaslui[0]
+print()
+print(f'Primeira estrada que sai de Vaslui: {primeira}')
+print(f'    posição [0] -> cidade vizinha: {primeira[0]}')
+print(f'    posição [1] -> custo em km   : {primeira[1]}')
 
 # Passo 5 
+print()
+print("Estradas que saem de Drobeta:")
+for vizinho, custo in mapa_romenia['Drobeta']:
+    print(f" Arad -> {vizinho} = {custo}km")
+
+print("Estradas que saem de Vaslui:")
+for vizinho, custo in mapa_romenia['Vaslui']:
+    print(f" Arad -> {vizinho} = {custo}km")
+
 print()
 print("Estradas que saem de Arad:")
 for vizinho, custo in mapa_romenia['Arad']:
