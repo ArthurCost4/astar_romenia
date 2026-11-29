@@ -15,15 +15,26 @@ def custo_do_caminho(caminho):
     return total
 
 print(f'Arad -> Sibiu custa {custo_da_estrada('Arad', 'Sibiu')} km')
+print(f'Timisoara -> Lugoj custa {custo_da_estrada('Timisoara', 'Lugoj')} km')
+print(f'Drobeta -> Lugoj custa {custo_da_estrada('Drobeta', 'Lugoj')} km')
+print(f'Drobeta -> Craiova custa {custo_da_estrada('Drobeta', 'Craiova')} km')
+
 print(f'Arad -> Bucharest custa {custo_da_estrada('Arad', 'Bucharest')} (Não existe estrada diretamente)')
 
 por_fagaras = ['Arad', 'Sibiu', 'Fagaras', 'Bucharest']
 por_pitesti = ['Arad', 'Sibiu', 'Rimnicu Vilcea', 'Pitesti', 'Bucharest']
+por_urziceni = ['Neamt', 'Iasi', 'Vaslui','Urziceni', 'Bucharest']
+por_giurgiu = ['Giurgiu', 'Bucharest']
+print(range(len(por_fagaras)))
 print()
 print('Caminho por Fagaras:', ' -> '.join(por_fagaras))
 print('     custo =', custo_do_caminho(por_fagaras), 'Km')
 print('Caminho por Pitesti:', ' -> '.join(por_pitesti))
 print(' custo =', custo_do_caminho(por_pitesti), 'km')
+print('Caminho por Urziceni:', ' -> '.join(por_urziceni))
+print(' custo =', custo_do_caminho(por_urziceni), 'km')
+print('Caminho por Giurigu:', ' -> '.join(por_giurgiu))
+print(' custo =', custo_do_caminho(por_giurgiu), 'km')
 
 def mostrar_g_h_f(caminho):
     'Para cada cidade do caminho imprime g (já andado), h (falta) e f = g + h.'
@@ -41,6 +52,10 @@ mostrar_g_h_f(por_fagaras)
 print()
 print('Valores ao longo do caminho por Pitesti:')
 mostrar_g_h_f(por_pitesti)
+print('Valores ao longo do caminho por Urziceni:')
+mostrar_g_h_f(por_urziceni)
+print('Valores ao longo do caminho por Giurgiu:')
+mostrar_g_h_f(por_giurgiu)
 
 
 # ------------------------------- DESAFIOS -----------------
